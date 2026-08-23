@@ -1,0 +1,12 @@
+Sovan = 8 
+Sovan_ = 10
+OLA = 9
+a = 9
+aaa = 90
+#@SOVAN = 8 
+#0Sovan = 98
+#*Sovan = 90
+#Sovan nn = 80
+#85Sovan = 51
+#Sov@n = 87
+#so-van = 90
