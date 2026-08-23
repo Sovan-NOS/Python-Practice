@@ -1,0 +1,5 @@
+a = float(input("Enter the value of a:" ))
+k = type(a)
+print("The type of this number is:", a)
+print(k)
+print(type(a))
